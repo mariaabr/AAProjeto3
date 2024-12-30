@@ -1,0 +1,14 @@
+Results for texts/grimmsFairyTalesEN.txt
+
+Top k=10 Most Frequent Letters Comparison between Exact and Space Saving Counter
+
+E                    -- Exact: 30130 | Saving Space: 30130 -- Acc: 100.0
+A                    -- Exact: 17573 | Saving Space: 17573 -- Acc: 100.0
+T                    -- Exact: 16445 | Saving Space: 16448 -- Acc: 100.02
+O                    -- Exact: 16371 | Saving Space: 16375 -- Acc: 100.02
+R                    -- Exact: 15141 | Saving Space: 15189 -- Acc: 100.32
+S                    -- Exact: 15011 | Saving Space: 15142 -- Acc: 100.87
+N                    -- Exact: 14832 | Saving Space: 15244 -- Acc: 102.78
+I                    -- Exact: 14027 | Saving Space: 15077 -- Acc: 107.49
+L                    -- Exact: 13657 | Saving Space: 15077 -- Acc: 110.4
+D                    -- Exact: 13468 | Saving Space: 15066 -- Acc: 111.87

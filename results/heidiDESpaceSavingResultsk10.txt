@@ -1,0 +1,14 @@
+Results for texts/heidiDE.txt
+
+Top k=10 Most Frequent Letters Comparison between Exact and Space Saving Counter
+
+E                    -- Exact: 18464 | Saving Space: 18464 -- Acc: 100.0
+N                    -- Exact: 10077 | Saving Space: 10080 -- Acc: 100.03
+R                    -- Exact: 8116  | Saving Space: 8116  -- Acc: 100.0
+T                    -- Exact: 8054  | Saving Space: 8054  -- Acc: 100.0
+H                    -- Exact: 6396  | Saving Space: 6410  -- Acc: 100.22
+A                    -- Exact: 6208  | Saving Space: 6422  -- Acc: 103.45
+I                    -- Exact: 6192  | Saving Space: 6423  -- Acc: 103.73
+S                    -- Exact: 5441  | Saving Space: 6407  -- Acc: 117.75
+G                    -- Exact: 5063  | Saving Space: 6405  -- Acc: 126.51
+L                    -- Exact: 4434  | Saving Space: 6404  -- Acc: 144.43
