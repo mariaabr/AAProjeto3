@@ -1,0 +1,14 @@
+Results for texts/heidiFI.txt
+
+Top k=200 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 295   | Space Saving: 295   -- Acc: 100.0
+pekka                -- Exact: 164   | Space Saving: 171   -- Acc: 104.27
+sanoi                -- Exact: 153   | Space Saving: 154   -- Acc: 100.65
+herra                -- Exact: 146   | Space Saving: 146   -- Acc: 100.0
+vielä                -- Exact: 136   | Space Saving: 136   -- Acc: 100.0
+jo                   -- Exact: 124   | Space Saving: 125   -- Acc: 100.81
+taas                 -- Exact: 112   | Space Saving: 113   -- Acc: 100.89
+sitte                -- Exact: 103   | Space Saving: 105   -- Acc: 101.94
+klaara               -- Exact: 102   | Space Saving: 130   -- Acc: 127.45
+isoisä               -- Exact: 91    | Space Saving: 105   -- Acc: 115.38

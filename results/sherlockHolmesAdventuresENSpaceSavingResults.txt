@@ -1,0 +1,14 @@
+Results for texts/sherlockHolmesAdventuresEN.txt
+
+Top k=200 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+said                 -- Exact: 486   | Space Saving: 487   -- Acc: 100.21
+upon                 -- Exact: 462   | Space Saving: 462   -- Acc: 100.0
+holmes               -- Exact: 455   | Space Saving: 455   -- Acc: 100.0
+one                  -- Exact: 369   | Space Saving: 369   -- Acc: 100.0
+would                -- Exact: 322   | Space Saving: 324   -- Acc: 100.62
+man                  -- Exact: 288   | Space Saving: 289   -- Acc: 100.35
+could                -- Exact: 286   | Space Saving: 288   -- Acc: 100.7
+mr                   -- Exact: 273   | Space Saving: 286   -- Acc: 104.76
+little               -- Exact: 269   | Space Saving: 273   -- Acc: 101.49
+see                  -- Exact: 228   | Space Saving: 234   -- Acc: 102.63

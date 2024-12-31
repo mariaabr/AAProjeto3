@@ -1,0 +1,14 @@
+Results for texts/grimmsFairyTalesEN.txt
+
+Top k=200 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+said                 -- Exact: 1160  | Space Saving: 1161  -- Acc: 100.09
+came                 -- Exact: 459   | Space Saving: 459   -- Acc: 100.0
+went                 -- Exact: 442   | Space Saving: 442   -- Acc: 100.0
+one                  -- Exact: 401   | Space Saving: 401   -- Acc: 100.0
+little               -- Exact: 400   | Space Saving: 403   -- Acc: 100.75
+away                 -- Exact: 291   | Space Saving: 292   -- Acc: 100.34
+go                   -- Exact: 277   | Space Saving: 278   -- Acc: 100.36
+king                 -- Exact: 275   | Space Saving: 295   -- Acc: 107.27
+would                -- Exact: 265   | Space Saving: 266   -- Acc: 100.38
+could                -- Exact: 259   | Space Saving: 261   -- Acc: 100.77

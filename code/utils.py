@@ -28,6 +28,14 @@ def most_frequent(total_top_k_letters, k):
     return {letter: occur for letter, occur in \
         sorted(total_top_k_letters.items(), key=lambda x: sum(x[1]), reverse=True)[:k]}
 
+def less_frequent(total_top_k_letters, k):
+    """
+    Calculates the k least frequent letters.
+    """
+
+    return {letter: occur for letter, occur in \
+        sorted(total_top_k_letters.items(), key=lambda x: sum(x[1]))[:k]}
+
 def variance(letterOccur, mean):
     """
     Calculates the variance.

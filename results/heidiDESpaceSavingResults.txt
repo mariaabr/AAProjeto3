@@ -1,0 +1,14 @@
+Results for texts/heidiDE.txt
+
+Top k=200 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 409   | Space Saving: 409   -- Acc: 100.0
+peter                -- Exact: 229   | Space Saving: 232   -- Acc: 101.31
+klara                -- Exact: 168   | Space Saving: 175   -- Acc: 104.17
+sagte                -- Exact: 149   | Space Saving: 150   -- Acc: 100.67
+kam                  -- Exact: 124   | Space Saving: 127   -- Acc: 102.42
+herr                 -- Exact: 123   | Space Saving: 123   -- Acc: 100.0
+immer                -- Exact: 123   | Space Saving: 123   -- Acc: 100.0
+ja                   -- Exact: 123   | Space Saving: 123   -- Acc: 100.0
+großvater            -- Exact: 122   | Space Saving: 125   -- Acc: 102.46
+schon                -- Exact: 119   | Space Saving: 120   -- Acc: 100.84

@@ -224,7 +224,6 @@ class Main:
                 f.write(f"Precision: {precision:.2f} %\n")
                 f.write(f"Average Precision (relative order): {avgRelativePrecision:.2f} %\n")
         
-
                 # plot mae and mre data
                 if self.repetitions > 1:
                     plt.plot(metricsPlot[0], metricsPlot[1], label="Total Events Relative Error")
@@ -258,7 +257,6 @@ class Main:
         results = []
         results.append(f"Results for {self.filename}\n")
         results.append(f"Top k={self.k} Most Frequent Letters Comparison between Exact and Space Saving Counter\n")
-        
 
         # compare exact count with the space saving results
         for letter in exactTopk:

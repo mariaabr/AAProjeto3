@@ -1,0 +1,14 @@
+Results for texts/heidiEN.txt
+
+Top k=200 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 690   | Space Saving: 690   -- Acc: 100.0
+said                 -- Exact: 313   | Space Saving: 317   -- Acc: 101.28
+peter                -- Exact: 241   | Space Saving: 244   -- Acc: 101.24
+child                -- Exact: 229   | Space Saving: 232   -- Acc: 101.31
+come                 -- Exact: 209   | Space Saving: 217   -- Acc: 103.83
+clara                -- Exact: 208   | Space Saving: 239   -- Acc: 114.9
+grandfather          -- Exact: 191   | Space Saving: 199   -- Acc: 104.19
+would                -- Exact: 189   | Space Saving: 196   -- Acc: 103.7
+old                  -- Exact: 185   | Space Saving: 188   -- Acc: 101.62
+little               -- Exact: 179   | Space Saving: 179   -- Acc: 100.0

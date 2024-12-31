@@ -1,0 +1,75 @@
+Results of texts/grimmsFairyTalesEN.txt
+Measure                 Value  Absolute Error    Relative Error (%)
+----------------  -----------  ----------------  --------------------
+Average Time (s)      0.01483  -                 -
+Vocabulary Size    2705.52     2397.481          46.982
+Number of Events  44877.5      1.46              0.003
+Minimum               4        3.0               300.0
+Mean                 16.589    7.795             88.639
+Maximum            1157.99     2.008             0.173
+
+Top k=25 Most Frequent Words:
+Word       Min      Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
+-------  -----  --------  -----  ---------------------------  -------------------------------  ----------  --------------------
+said       920  1157.99    1360                        2.008                            0.173    3629.63                60.2464
+came       336   458.476    564                        0.524                            0.114    1272.29                35.6691
+went       316   442.136    564                        0.136                            0.031    1422.51                37.7162
+one        256   400.404    536                        0.596                            0.149    1275.21                35.7101
+little     288   399.8      524                        0.2                              0.05     1143.77                33.8196
+away       204   290.756    376                        0.244                            0.084     861.828               29.3569
+go         196   276.576    380                        0.424                            0.153     825.62                28.7336
+king       176   275.44     364                        0.44                             0.16      838.15                28.9508
+would      168   265.376    352                        0.376                            0.142     821.307               28.6584
+could      172   259.272    360                        0.272                            0.105     736.078               27.1308
+took       172   247.656    340                        0.656                            0.266     690.122               26.2702
+man        140   219.524    300                        0.476                            0.216     636.333               25.2257
+old        136   206.236    292                        1.236                            0.603     656.936               25.6308
+good       124   204.508    280                        0.492                            0.24      621.87                24.9373
+upon       132   197.416    268                        1.416                            0.722     581.483               24.114
+time       124   196.7      284                        1.3                              0.657     604.966               24.5961
+come       112   189.12     280                        1.12                             0.596     598.714               24.4686
+day        120   183.956    288                        0.044                            0.024     553.198               23.5202
+saw        104   183.08     260                        0.08                             0.044     568.594               23.8452
+home       112   178.8      240                        1.2                              0.667     562.208               23.7109
+take        96   167.788    240                        0.788                            0.472     511.267               22.6112
+shall       96   167.588    236                        0.412                            0.245     511.494               22.6162
+must       100   166.008    244                        0.008                            0.005     495.04                22.2495
+well        88   165.764    248                        0.236                            0.142     506.824               22.5128
+thought    100   165.728    236                        0.728                            0.441     476.246               21.8231
+
+Accuracy: 100.00 %
+Precision: 100.00 %
+Average Precision (relative order): 80.26 %
+Relative Order Accuracy (most frequent): 0.00%
+Word           Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
+-----------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
+eaters           4       4      4                            3                              300           0                     0
+ice              4       4      4                            3                              300           0                     0
+17851863         4       4      4                            3                              300           0                     0
+dreams           4       4      4                            3                              300           0                     0
+whati            4       4      4                            3                              300           0                     0
+searcher         4       4      4                            3                              300           0                     0
+itting           4       4      4                            3                              300           0                     0
+reflected        4       4      4                            3                              300           0                     0
+possess          4       4      4                            3                              300           0                     0
+situated         4       4      4                            3                              300           0                     0
+foreign          4       4      4                            3                              300           0                     0
+discourse        4       4      4                            3                              300           0                     0
+anywhere         4       4      4                            3                              300           0                     0
+gravely          4       4      4                            3                              300           0                     0
+scorching        4       4      4                            3                              300           0                     0
+mercilessly      4       4      4                            3                              300           0                     0
+beauti           4       4      4                            3                              300           0                     0
+envied           4       4      4                            3                              300           0                     0
+dropping         4       4      4                            3                              300           0                     0
+university       4       4      4                            3                              300           0                     0
+carts            4       4      4                            3                              300           0                     0
+hes              4       4      4                            3                              300           0                     0
+panting          4       4      4                            3                              300           0                     0
+trial            4       4      4                            3                              300           0                     0
+dislike          4       4      4                            3                              300           0                     0
+
+Accuracy: 99.02 %
+Precision: 0.00 %
+Average Precision (relative order): 0.00 %
+Relative Order Accuracy (least frequent): 0.00%
