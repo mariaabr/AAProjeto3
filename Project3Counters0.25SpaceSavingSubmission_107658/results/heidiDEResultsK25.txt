@@ -1,0 +1,73 @@
+Results of texts/heidiDE.txt
+Measure                 Value  Absolute Error    Relative Error (%)
+----------------  -----------  ----------------  --------------------
+Average Time (s)      0.00609  -                 -
+Vocabulary Size    1913.4      2723.596          58.736
+Number of Events  17325.8      6.212             0.036
+Minimum               4        3.0               300.0
+Mean                  9.056    5.318             142.284
+Maximum             410.672    1.672             0.409
+
+Top k=25 Most Frequent Words:
+Word          Min     Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
+----------  -----  -------  -----  ---------------------------  -------------------------------  ----------  --------------------
+heidi         320  410.672    520                        1.672                            0.409    1236.96                35.1704
+peter         136  229.968    316                        0.968                            0.423     726.143               26.947
+klara         104  168.192    244                        0.192                            0.114     503.547               22.4399
+sagte          80  148.7      212                        0.3                              0.201     438.374               20.9374
+immer          72  123.928    172                        0.928                            0.754     348.699               18.6735
+herr           68  123.48     192                        0.48                             0.39      378.066               19.4439
+kam            68  123.468    188                        0.532                            0.429     355.413               18.8524
+großvater      72  122.132    180                        0.132                            0.108     369.807               19.2304
+ja             68  121.752    184                        1.248                            1.015     349.986               18.7079
+schon          60  117.916    188                        1.084                            0.911     357.273               18.9017
+großmama       60  115.396    176                        0.396                            0.344     368.771               19.2034
+ganz           60  114.024    176                        0.976                            0.849     370.207               19.2408
+mehr           52  102.888    168                        0.112                            0.109     342.379               18.5035
+konnte         48  102.528    164                        0.472                            0.458     295.401               17.1872
+doktor         48  100.74     168                        1.26                             1.235     317.996               17.8325
+großmutter     48   99.704    152                        0.296                            0.296     296.136               17.2086
+öhi            44   92.004    148                        0.004                            0.004     283.568               16.8395
+mußte          32   84.316    136                        0.316                            0.376     236.748               15.3866
+gar            44   84.244    128                        0.244                            0.29      248.788               15.773
+wenig          36   78.824    140                        0.176                            0.223     247.737               15.7397
+muß            36   77.212    124                        0.212                            0.275     231.187               15.2048
+gut            32   73.288    124                        0.712                            0.962     215.685               14.6862
+oben           24   72.048    124                        0.048                            0.067     225.246               15.0082
+gleich         24   67.316    104                        0.684                            1.006     194.62                13.9506
+alp            20   61.888    108                        0.112                            0.181     187.635               13.698
+
+Accuracy: 99.96 %
+Precision: 96.00 %
+Average Precision (relative order): 38.59 %
+Word               Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
+---------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
+e                    4       4      4                            3                              300           0                     0
+verheimlichen        4       4      4                            3                              300           0                     0
+klappern             4       4      4                            3                              300           0                     0
+verlassen            4       4      4                            3                              300           0                     0
+sichtlich            4       4      4                            3                              300           0                     0
+nachrichten          4       4      4                            3                              300           0                     0
+erstaunten           4       4      4                            3                              300           0                     0
+entzweischlagen      4       4      4                            3                              300           0                     0
+zerstört             4       4      4                            3                              300           0                     0
+aufzusetzen          4       4      4                            3                              300           0                     0
+stummem              4       4      4                            3                              300           0                     0
+geld                 4       4      4                            3                              300           0                     0
+tiere                4       4      4                            3                              300           0                     0
+getrocknet           4       4      4                            3                              300           0                     0
+erbitten             4       4      4                            3                              300           0                     0
+herrliche            4       4      4                            3                              300           0                     0
+häuslichkeit         4       4      4                            3                              300           0                     0
+ganzem               4       4      4                            3                              300           0                     0
+ließen               4       4      4                            3                              300           0                     0
+entsetzen            4       4      4                            3                              300           0                     0
+schicksals           4       4      4                            3                              300           0                     0
+sprüche              4       4      4                            3                              300           0                     0
+herumgewandert       4       4      4                            3                              300           0                     0
+gesandt              4       4      4                            3                              300           0                     0
+fortmeckernd         4       4      4                            3                              300           0                     0
+
+Accuracy: 98.92 %
+Precision: 0.00 %
+Average Precision (relative order): 0.00 %

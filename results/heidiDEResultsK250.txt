@@ -265,7 +265,6 @@ tisch            4   12.3689     32                   0.368852                  
 Accuracy: 99.78 %
 Precision: 98.00 %
 Average Precision (relative order): 9.85 %
-Relative Order Accuracy (most frequent): 0.00%
 Word                        Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 ------------------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 e                             4       4      4                            3                              300           0                     0
@@ -522,4 +521,3 @@ hereinzutreten                4       4      4                            3     
 Accuracy: 89.22 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

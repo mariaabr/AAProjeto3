@@ -1,7 +1,7 @@
 Results of texts/sherlockHolmesAdventuresEN.txt
 Measure                 Value  Absolute Error    Relative Error (%)
 ----------------  -----------  ----------------  --------------------
-Average Time (s)      0.01476  -                 -
+Average Time (s)      0.01483  -                 -
 Vocabulary Size    4045.32     4506.684          52.697
 Number of Events  46985.2      5.24              0.011
 Minimum               4        3.0               300.0
@@ -115,7 +115,6 @@ something     20   64.136    108                        0.136                   
 Accuracy: 99.98 %
 Precision: 99.00 %
 Average Precision (relative order): 48.94 %
-Relative Order Accuracy (most frequent): 0.00%
 Word                Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 ----------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 judicial              4       4      4                            3                              300           0                     0
@@ -222,4 +221,3 @@ operations            4       4      4                            3             
 Accuracy: 97.66 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

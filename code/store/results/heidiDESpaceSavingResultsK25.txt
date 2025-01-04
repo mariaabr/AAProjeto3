@@ -1,0 +1,29 @@
+Results for texts/heidiDE.txt
+
+Top k=25 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 409   | Space Saving: 693   -- Acc: 169.44
+peter                -- Exact: 229   | Space Saving: 0     -- Acc: 0.0 
+klara                -- Exact: 168   | Space Saving: 0     -- Acc: 0.0 
+sagte                -- Exact: 149   | Space Saving: 693   -- Acc: 465.1
+kam                  -- Exact: 124   | Space Saving: 0     -- Acc: 0.0 
+herr                 -- Exact: 123   | Space Saving: 0     -- Acc: 0.0 
+immer                -- Exact: 123   | Space Saving: 0     -- Acc: 0.0 
+ja                   -- Exact: 123   | Space Saving: 0     -- Acc: 0.0 
+großvater            -- Exact: 122   | Space Saving: 0     -- Acc: 0.0 
+schon                -- Exact: 119   | Space Saving: 0     -- Acc: 0.0 
+ganz                 -- Exact: 115   | Space Saving: 0     -- Acc: 0.0 
+großmama             -- Exact: 115   | Space Saving: 0     -- Acc: 0.0 
+konnte               -- Exact: 103   | Space Saving: 0     -- Acc: 0.0 
+mehr                 -- Exact: 103   | Space Saving: 0     -- Acc: 0.0 
+doktor               -- Exact: 102   | Space Saving: 0     -- Acc: 0.0 
+großmutter           -- Exact: 100   | Space Saving: 693   -- Acc: 693.0
+öhi                  -- Exact: 92    | Space Saving: 0     -- Acc: 0.0 
+gar                  -- Exact: 84    | Space Saving: 0     -- Acc: 0.0 
+mußte                -- Exact: 84    | Space Saving: 0     -- Acc: 0.0 
+wenig                -- Exact: 79    | Space Saving: 0     -- Acc: 0.0 
+muß                  -- Exact: 77    | Space Saving: 0     -- Acc: 0.0 
+gut                  -- Exact: 74    | Space Saving: 0     -- Acc: 0.0 
+oben                 -- Exact: 72    | Space Saving: 0     -- Acc: 0.0 
+gleich               -- Exact: 68    | Space Saving: 0     -- Acc: 0.0 
+stand                -- Exact: 63    | Space Saving: 0     -- Acc: 0.0 

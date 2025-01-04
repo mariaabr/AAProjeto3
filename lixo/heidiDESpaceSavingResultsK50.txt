@@ -1,0 +1,54 @@
+Results for texts/heidiDE.txt
+
+Top k=50 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 409   | Space Saving: 419   -- Acc: 102.44
+peter                -- Exact: 229   | Space Saving: 0     -- Acc: 0.0 
+klara                -- Exact: 168   | Space Saving: 0     -- Acc: 0.0 
+sagte                -- Exact: 149   | Space Saving: 345   -- Acc: 231.54
+kam                  -- Exact: 124   | Space Saving: 0     -- Acc: 0.0 
+herr                 -- Exact: 123   | Space Saving: 346   -- Acc: 281.3
+immer                -- Exact: 123   | Space Saving: 345   -- Acc: 280.49
+ja                   -- Exact: 123   | Space Saving: 345   -- Acc: 280.49
+großvater            -- Exact: 122   | Space Saving: 0     -- Acc: 0.0 
+schon                -- Exact: 119   | Space Saving: 0     -- Acc: 0.0 
+ganz                 -- Exact: 115   | Space Saving: 0     -- Acc: 0.0 
+großmama             -- Exact: 115   | Space Saving: 0     -- Acc: 0.0 
+konnte               -- Exact: 103   | Space Saving: 0     -- Acc: 0.0 
+mehr                 -- Exact: 103   | Space Saving: 0     -- Acc: 0.0 
+doktor               -- Exact: 102   | Space Saving: 347   -- Acc: 340.2
+großmutter           -- Exact: 100   | Space Saving: 352   -- Acc: 352.0
+öhi                  -- Exact: 92    | Space Saving: 0     -- Acc: 0.0 
+gar                  -- Exact: 84    | Space Saving: 0     -- Acc: 0.0 
+mußte                -- Exact: 84    | Space Saving: 0     -- Acc: 0.0 
+wenig                -- Exact: 79    | Space Saving: 345   -- Acc: 436.71
+muß                  -- Exact: 77    | Space Saving: 0     -- Acc: 0.0 
+gut                  -- Exact: 74    | Space Saving: 0     -- Acc: 0.0 
+oben                 -- Exact: 72    | Space Saving: 0     -- Acc: 0.0 
+gleich               -- Exact: 68    | Space Saving: 0     -- Acc: 0.0 
+stand                -- Exact: 63    | Space Saving: 0     -- Acc: 0.0 
+alp                  -- Exact: 62    | Space Saving: 0     -- Acc: 0.0 
+hand                 -- Exact: 62    | Space Saving: 0     -- Acc: 0.0 
+freude               -- Exact: 61    | Space Saving: 0     -- Acc: 0.0 
+sehen                -- Exact: 61    | Space Saving: 0     -- Acc: 0.0 
+wohl                 -- Exact: 61    | Space Saving: 0     -- Acc: 0.0 
+zeit                 -- Exact: 60    | Space Saving: 345   -- Acc: 575.0
+hütte                -- Exact: 59    | Space Saving: 0     -- Acc: 0.0 
+nie                  -- Exact: 57    | Space Saving: 0     -- Acc: 0.0 
+ging                 -- Exact: 56    | Space Saving: 0     -- Acc: 0.0 
+kind                 -- Exact: 54    | Space Saving: 0     -- Acc: 0.0 
+kommen               -- Exact: 54    | Space Saving: 0     -- Acc: 0.0 
+sei                  -- Exact: 52    | Space Saving: 0     -- Acc: 0.0 
+wurde                -- Exact: 51    | Space Saving: 0     -- Acc: 0.0 
+sesemann             -- Exact: 49    | Space Saving: 0     -- Acc: 0.0 
+hinauf               -- Exact: 48    | Space Saving: 0     -- Acc: 0.0 
+zurück               -- Exact: 47    | Space Saving: 0     -- Acc: 0.0 
+recht                -- Exact: 46    | Space Saving: 0     -- Acc: 0.0 
+augen                -- Exact: 46    | Space Saving: 0     -- Acc: 0.0 
+geißen               -- Exact: 46    | Space Saving: 0     -- Acc: 0.0 
+frankfurt            -- Exact: 46    | Space Saving: 0     -- Acc: 0.0 
+rief                 -- Exact: 45    | Space Saving: 0     -- Acc: 0.0 
+schön                -- Exact: 45    | Space Saving: 0     -- Acc: 0.0 
+lange                -- Exact: 45    | Space Saving: 0     -- Acc: 0.0 
+tag                  -- Exact: 44    | Space Saving: 0     -- Acc: 0.0 
+morgen               -- Exact: 44    | Space Saving: 0     -- Acc: 0.0 

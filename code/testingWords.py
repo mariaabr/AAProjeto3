@@ -126,6 +126,20 @@ class Main:
             globalInfo[3].append(round(self.minEvents, 3))
             globalInfo[4].append(round(self.meanEvents, 3))
             globalInfo[5].append(round(self.maxEvents, 3))
+
+            filenameLanguage = self.filename.split('/')[-1].split('.')[0]
+            resultsFile = os.path.join(self.resultsDir, f"{filenameLanguage}ResultsExactCounterK{self.k}.txt")
+
+            with open(resultsFile, 'w', encoding='utf-8') as f:
+                f.write(f"Results of {self.filename}\n")
+                f.write(tabulate(globalInfo, headers=headers))
+                f.write("\n\nTop k Most Frequent Words:\n")
+                for word, count in self.exactTopkWords.items():
+                    f.write(f"{word}: {count}\n")
+                f.write("\n\nBottom k Less Frequent Words:\n")
+                for word, count in self.exactlessFrequentWords.items():
+                    f.write(f"{word}: {count}\n")
+
         else:
             headers.extend(["Absolute Error", "Relative Error (%)"])
 
@@ -175,7 +189,7 @@ class Main:
                 print("\nAverage Results:")
                 print(tabulate(globalInfo, headers=headers))
 
-                # Top k most frequent words
+                # top k most frequent words
                 print(f"\nTop k={self.k} Most Frequent Words:")
                 if exact:
                     exactHeaders = ["Word", "Occurrences"]
@@ -234,17 +248,14 @@ class Main:
                     f.write(f"Precision: {precision:.2f} %\n")
                     f.write(f"Average Precision (relative order): {avgRelativePrecision:.2f} %\n")
 
-                    relativeOrderAccuracyMostFrequent = self.compareRelativeOrder(self.exactTopkWords, lessFrequentTopk)
-                    f.write(f"Relative Order Accuracy (most frequent): {relativeOrderAccuracyMostFrequent:.2f}%\n")
-
                     # plot mae and mre data
                     if self.repetitions > 1:
                         plt.plot(metricsPlot[0], metricsPlot[1], label="Total Events Relative Error")
-                        plt.ylabel("Relative Error (%)")
+                        plt.ylabel("Mean Absolute Error (%)")
                         plt.xlabel("Repetition")
-                        plt.title(f"Relative Error for {counter.__name__} of {self.filename}")
+                        plt.title(f"Mean Absolute Error for {counter.__name__} of {self.filename}")
                         plt.legend()
-                        plot_file = os.path.join(self.plotsDir, f"{filenameLanguage}RelativeErrorPlotMostFrequentWordsK{self.k}.png")
+                        plot_file = os.path.join(self.plotsDir, f"{filenameLanguage}MeanAbsoluteErrorPlotMostFrequentWordsK{self.k}.png")
                         plt.savefig(plot_file)  # save the plot as image
                         plt.clf()
                         
@@ -257,7 +268,7 @@ class Main:
                         plt.savefig(plot_file)
                         plt.clf()
 
-                # Bottom k least frequent words
+                # bottom k least frequent words
                 print(f"\nk={self.k} Less Frequent Words:")
                 if exact:
                     exactHeaders = ["Word", "Occurrences"]
@@ -316,8 +327,6 @@ class Main:
                     f.write(f"Precision: {precision:.2f} %\n")
                     f.write(f"Average Precision (relative order): {avgRelativePrecision:.2f} %\n")
                     
-                    relativeOrderAccuracyLeastFrequent = self.compareRelativeOrder(self.exactlessFrequentWords, lessFrequentTopk)
-                    f.write(f"Relative Order Accuracy (least frequent): {relativeOrderAccuracyLeastFrequent:.2f}%\n")
 
                     # plot mae and mre data
                     if self.repetitions > 1:
@@ -339,28 +348,11 @@ class Main:
                         plt.savefig(plot_file)
                         plt.clf()
 
-    def compareRelativeOrder(self, exactK, fixedProbK):
-        """
-        Compares the relative order of the most and less frequent k words between exact and fixed probability counters.
-        """
-
-        exactWords = list(exactK.keys())
-        fixedProbWords = list(fixedProbK.keys())
-        
-        correctOrder = 0
-        totalWords = min(len(exactWords), len(fixedProbWords))
-        
-        for i in range(totalWords):
-            if exactWords[i] == fixedProbWords[i]:
-                correctOrder += 1
-        
-        accuracy = (correctOrder / totalWords) * 100
-        logging.info(f"Relative Order Accuracy: {accuracy:.2f}%")
-        print(f"Relative Order Accuracy: {accuracy:.2f}%")
-        
-        return accuracy
-
     def getStatsSpaceSaving(self, exactCounter, spaceSavingCounter):
+        """
+        Retrieve space saving count statistics such as accuracy.
+        """
+
         print("\n"f"Comparing Space Saving Counter vs Exact Counter\n")
 
         exact = exactCounter()
@@ -374,6 +366,7 @@ class Main:
         for word in exactTopk:
             exactValue = exactTopk.get(word, 0)
             spaceSavingValue = spaceSaving.get(word, 0)
+            # accuracy = round(abs(exactValue - spaceSavingValue) / exactValue * 100, 2) if exactValue > 0 else 0
             accuracy = round(spaceSavingValue / exactValue * 100, 2) if exactValue > 0 else 0
             print("{:<20} -- Exact: {:<5} | Saving Space: {:<5} -- Acc: {:<4}".format(word, exactValue, spaceSavingValue, accuracy))
             results.append(f"{word:<20} -- Exact: {exactValue:<5} | Space Saving: {spaceSavingValue:<5} -- Acc: {accuracy:<4}")
@@ -388,9 +381,8 @@ class Main:
 def main():
     logging.basicConfig(level=logging.INFO)
 
-    kValues = [25, 50, 100, 250, 500]
+    kValues = [25, 50, 100, 250, 500, 700]
     stories = ["texts/sherlockHolmesAdventuresEN.txt", "texts/sherlockHolmesMemoirsEN.txt", "texts/sherlockHolmesReturnEN.txt", "texts/grimmsFairyTalesEN.txt", "texts/heidiEN.txt", "texts/heidiDE.txt", "texts/heidiFI.txt"]
-    # stories = ["texts/heidiFI.txt"]
 
     for filename in stories:
 

@@ -1,0 +1,54 @@
+Results for texts/heidiEN.txt
+
+Top k=50 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+heidi                -- Exact: 690   | Space Saving: 711   -- Acc: 103.04
+said                 -- Exact: 313   | Space Saving: 0     -- Acc: 0.0 
+peter                -- Exact: 241   | Space Saving: 502   -- Acc: 208.3
+child                -- Exact: 229   | Space Saving: 0     -- Acc: 0.0 
+come                 -- Exact: 209   | Space Saving: 0     -- Acc: 0.0 
+clara                -- Exact: 208   | Space Saving: 504   -- Acc: 242.31
+grandfather          -- Exact: 191   | Space Saving: 0     -- Acc: 0.0 
+would                -- Exact: 189   | Space Saving: 0     -- Acc: 0.0 
+old                  -- Exact: 185   | Space Saving: 0     -- Acc: 0.0 
+little               -- Exact: 179   | Space Saving: 0     -- Acc: 0.0 
+could                -- Exact: 167   | Space Saving: 0     -- Acc: 0.0 
+go                   -- Exact: 165   | Space Saving: 0     -- Acc: 0.0 
+oh                   -- Exact: 146   | Space Saving: 0     -- Acc: 0.0 
+grandmother          -- Exact: 141   | Space Saving: 501   -- Acc: 355.32
+see                  -- Exact: 136   | Space Saving: 0     -- Acc: 0.0 
+must                 -- Exact: 132   | Space Saving: 501   -- Acc: 379.55
+time                 -- Exact: 121   | Space Saving: 0     -- Acc: 0.0 
+sesemann             -- Exact: 115   | Space Saving: 0     -- Acc: 0.0 
+like                 -- Exact: 113   | Space Saving: 0     -- Acc: 0.0 
+day                  -- Exact: 110   | Space Saving: 0     -- Acc: 0.0 
+one                  -- Exact: 105   | Space Saving: 0     -- Acc: 0.0 
+asked                -- Exact: 103   | Space Saving: 0     -- Acc: 0.0 
+get                  -- Exact: 101   | Space Saving: 0     -- Acc: 0.0 
+mr                   -- Exact: 100   | Space Saving: 0     -- Acc: 0.0 
+uncle                -- Exact: 95    | Space Saving: 0     -- Acc: 0.0 
+away                 -- Exact: 92    | Space Saving: 0     -- Acc: 0.0 
+never                -- Exact: 90    | Space Saving: 0     -- Acc: 0.0 
+tell                 -- Exact: 90    | Space Saving: 0     -- Acc: 0.0 
+miss                 -- Exact: 89    | Space Saving: 0     -- Acc: 0.0 
+many                 -- Exact: 88    | Space Saving: 0     -- Acc: 0.0 
+came                 -- Exact: 83    | Space Saving: 0     -- Acc: 0.0 
+know                 -- Exact: 83    | Space Saving: 0     -- Acc: 0.0 
+home                 -- Exact: 82    | Space Saving: 0     -- Acc: 0.0 
+soon                 -- Exact: 82    | Space Saving: 0     -- Acc: 0.0 
+doctor               -- Exact: 80    | Space Saving: 0     -- Acc: 0.0 
+last                 -- Exact: 80    | Space Saving: 0     -- Acc: 0.0 
+long                 -- Exact: 80    | Space Saving: 0     -- Acc: 0.0 
+every                -- Exact: 78    | Space Saving: 0     -- Acc: 0.0 
+man                  -- Exact: 78    | Space Saving: 0     -- Acc: 0.0 
+called               -- Exact: 75    | Space Saving: 0     -- Acc: 0.0 
+always               -- Exact: 75    | Space Saving: 0     -- Acc: 0.0 
+shall                -- Exact: 74    | Space Saving: 0     -- Acc: 0.0 
+boy                  -- Exact: 74    | Space Saving: 0     -- Acc: 0.0 
+dont                 -- Exact: 74    | Space Saving: 0     -- Acc: 0.0 
+think                -- Exact: 73    | Space Saving: 501   -- Acc: 686.3
+take                 -- Exact: 73    | Space Saving: 0     -- Acc: 0.0 
+goats                -- Exact: 73    | Space Saving: 0     -- Acc: 0.0 
+saw                  -- Exact: 73    | Space Saving: 0     -- Acc: 0.0 
+grandmama            -- Exact: 72    | Space Saving: 0     -- Acc: 0.0 
+still                -- Exact: 72    | Space Saving: 0     -- Acc: 0.0 

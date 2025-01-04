@@ -1,12 +1,12 @@
 Results of texts/heidiDE.txt
-Measure                Value  Absolute Error    Relative Error (%)
-----------------  ----------  ----------------  --------------------
-Average Time (s)      0.0061  -                 -
-Vocabulary Size    1913.4     2723.596          58.736
-Number of Events  17325.8     6.212             0.036
-Minimum               4       3.0               300.0
-Mean                  9.056   5.318             142.284
-Maximum             410.672   1.672             0.409
+Measure                 Value  Absolute Error    Relative Error (%)
+----------------  -----------  ----------------  --------------------
+Average Time (s)      0.00612  -                 -
+Vocabulary Size    1913.4      2723.596          58.736
+Number of Events  17325.8      6.212             0.036
+Minimum               4        3.0               300.0
+Mean                  9.056    5.318             142.284
+Maximum             410.672    1.672             0.409
 
 Top k=50 Most Frequent Words:
 Word          Min     Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
@@ -65,7 +65,6 @@ tag            12   43.74      80                        0.26                   
 Accuracy: 100.00 %
 Precision: 100.00 %
 Average Precision (relative order): 29.07 %
-Relative Order Accuracy (most frequent): 0.00%
 Word               Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 ---------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 e                    4       4      4                            3                              300           0                     0
@@ -122,4 +121,3 @@ getreulich           4       4      4                            3              
 Accuracy: 97.84 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

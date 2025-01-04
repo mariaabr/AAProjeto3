@@ -1,12 +1,12 @@
 Results of texts/grimmsFairyTalesEN.txt
-Measure                 Value  Absolute Error    Relative Error (%)
-----------------  -----------  ----------------  --------------------
-Average Time (s)      0.01481  -                 -
-Vocabulary Size    2705.52     2397.481          46.982
-Number of Events  44877.5      1.46              0.003
-Minimum               4        3.0               300.0
-Mean                 16.589    7.795             88.639
-Maximum            1157.99     2.008             0.173
+Measure               Value  Absolute Error    Relative Error (%)
+----------------  ---------  ----------------  --------------------
+Average Time (s)      0.015  -                 -
+Vocabulary Size    2705.52   2397.481          46.982
+Number of Events  44877.5    1.46              0.003
+Minimum               4      3.0               300.0
+Mean                 16.589  7.795             88.639
+Maximum            1157.99   2.008             0.173
 
 Top k=100 Most Frequent Words:
 Word         Min      Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
@@ -115,7 +115,6 @@ castle        36    79.876    140                        0.124                  
 Accuracy: 99.96 %
 Precision: 99.00 %
 Average Precision (relative order): 59.75 %
-Relative Order Accuracy (most frequent): 0.00%
 Word             Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 -------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 eaters             4       4      4                            3                              300           0                     0
@@ -222,4 +221,3 @@ unpack             4       4      4                            3                
 Accuracy: 96.08 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

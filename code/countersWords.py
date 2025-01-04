@@ -3,6 +3,7 @@ from collections import defaultdict
 import re
 from utils import open_file
 from random import random, seed
+from heapq import heappush, heappop, heapify
 
 class CountersCalculation:
     """
@@ -26,7 +27,7 @@ class CountersCalculation:
 
         file = open_file(self.filename, option="r")
         while chunk := file.read(1024):
-            words = re.findall(r'\b\w+\b', chunk)  # Extract words using regex
+            words = re.findall(r'\b\w+\b', chunk)  # extract words using regex
             for word in words:
                 self.wordsOccur1[word.lower()] += 1
         file.close()
@@ -42,7 +43,7 @@ class CountersCalculation:
 
         file = open_file(self.filename, option="r")
         while chunk := file.read(1024):
-            words = re.findall(r'\b\w+\b', chunk)  # Extract words using regex
+            words = re.findall(r'\b\w+\b', chunk)  # extract words using regex
             for word in words:
                 if random() < self.fixedProbability:
                     self.wordsOccur2[word.lower()] += 1
@@ -57,7 +58,7 @@ class CountersCalculation:
         """
         self.estimatedOccurFp = {}
         for word, occur in wordsOccur.items():
-            self.estimatedOccurFp[word] = int(occur * (1 / self.fixedProbability))  # Estimated total count of occurrences
+            self.estimatedOccurFp[word] = int(occur * (1 / self.fixedProbability))  # estimated total count of occurrences
 
         return dict(self.estimatedOccurFp)
 
@@ -66,24 +67,30 @@ class CountersCalculation:
         Calculates the frequency of words in the text using a space-saving counter algorithm,
         tracking the most frequent items in a data stream while using minimal memory.
         """
-        # self.k = int(1 / self.threshold)
+        k = int(1 / self.threshold)
         self.wordsOccur3 = defaultdict(int)
-
+        min_heap = []
+        
+        logging.info(f"K SIZE SPACE SAVING: {self.k}")
         file = open_file(self.filename, option="r")
         while chunk := file.read(1024):
-            words = re.findall(r'\b\w+\b', chunk)  # Extract words using regex
+            words = re.findall(r'\b\w+\b', chunk)  # extract words using regex
             for word in words:
                 word = word.lower()
                 keys = self.wordsOccur3.keys()
                 if word in keys:
                     self.wordsOccur3[word] += 1
+                # elif len(keys) < k:
                 elif len(keys) < self.k:
                     self.wordsOccur3[word] = 1
                 else:
                     smallestWord, smallestOccur = min(self.wordsOccur3.items(), key=lambda item: item[1])
-                    self.wordsOccur3.pop(smallestWord)  # Replace item with smallest counter by word
+                    self.wordsOccur3.pop(smallestWord)  # replace item with smallest counter by word
                     self.wordsOccur3[word] = smallestOccur + 1
+
         file.close()
+
+        logging.info(f"Final word occurrences: {self.wordsOccur3}")
 
         return dict(self.wordsOccur3)
 
@@ -91,7 +98,7 @@ class CountersCalculation:
         """
         Returns the top k words, the default value is 10.
         """
-        sortedOccur = sorted(wordsOccur.items(), key=lambda item: item[1], reverse=True)  # Sort by value: number of occurrences
+        sortedOccur = sorted(wordsOccur.items(), key=lambda item: item[1], reverse=True)  # sort by value: number of occurrences
         topkWords = sortedOccur[:k]
 
         return dict(topkWords)
@@ -100,7 +107,7 @@ class CountersCalculation:
         """
         Returns the k least frequent words, the default value is 10.
         """
-        sortedOccur = sorted(wordsOccur.items(), key=lambda item: item[1])  # Sort by value: number of occurrences (ascending)
+        sortedOccur = sorted(wordsOccur.items(), key=lambda item: item[1])  # sort by value: number of occurrences (ascending)
         leastFrequentWords = sortedOccur[:k]
 
         return dict(leastFrequentWords)

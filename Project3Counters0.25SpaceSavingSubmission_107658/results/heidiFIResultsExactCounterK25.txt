@@ -1,0 +1,64 @@
+Results of texts/heidiFI.txt
+Measure                 Value
+----------------  -----------
+Average Time (s)      0.01035
+Vocabulary Size    7003
+Number of Events  19713
+Minimum               1
+Mean                  2.815
+Maximum             295
+
+Top k Most Frequent Words:
+heidi: 295
+pekka: 164
+sanoi: 153
+herra: 146
+vielä: 136
+jo: 124
+taas: 112
+sitte: 103
+klaara: 102
+isoisä: 91
+mummo: 89
+tohtori: 84
+heti: 81
+kaikki: 80
+vähän: 77
+heidin: 71
+miten: 68
+aina: 68
+tuli: 68
+enää: 67
+ettei: 62
+setä: 62
+kerran: 61
+siellä: 58
+sitten: 54
+
+
+Bottom k Less Frequent Words:
+etext: 1
+prepared: 1
+by: 1
+siren: 1
+and: 1
+tapio: 1
+riikonen: 1
+oppiansa: 1
+alpeilta: 1
+kirj: 1
+johanna: 1
+spyri: 1
+nuorten: 1
+kirjoja: 1
+19: 1
+helsingissä: 1
+kustannusosakeyhtiö: 1
+otava: 1
+1907: 1
+1: 1
+2: 1
+3: 1
+4: 1
+6: 1
+7: 1

@@ -5,145 +5,57 @@
 
 Deadline -> 3rd of january
 
-### Goals of this project
-1. Design and test randomized algorithms to solve the combinatorial problem of the first project. It can both generate candidate solutions randomly and combine some degree of randomness with appropriate heuristics.
-2. Perform a formal compuatcional complexity analysis of the developed algorithms.
-3. Carry out a sequence of experiments, for successively larger problem instances, to register and analyze:
-    - the number of basic operations carried out (1)
-    - the execution time (2)
-    - the number of solutions/configurations tested (3)
-    - the accuracy of the obtained solutions, y comparing them with the solutions obtained with the algorithms of the first project (4)
-4. Compare the results of the experimental and the formal analysis.
-5. Determine the largest graph that can be processed by the computer, without taking to much time (how much is to much time?).
-6. Estimeate the execution time that would be required by much larger problem instances.
-7. Write a report (8 pages, maximum).
+## Goals of this project
+1. The goal is to **identify frequent words** in text files (books) using different methods, and to **evaluate the quality of estimates** regarding the exact counts.
 
-The **graph instances** are represent in the same scenario as the first project.
-The ideia is to generate successively larger **random graphs** with 4, 5, ..., **n vertices** using the student number as seed.
+2. Develop and test three different approaches:
+- exact counters,
+- approximate counters: a fixed probability counter with probability 1/4,
+- one algorithm to identify frequent items in data streams: space saving count.
 
-For each **fixed number of vertices**, generate **graph instances with 12.5%, 25%, 50% and 75%** of the **maximum number of possible edges** for that number of vertices.
-To do this, it was used the Python's NetworkX package.
+3. Analysis the computational efficiency and limitations of the developed approaches.
+- in terms of absolute and relative errors (lowest value, highest value, average value, etc.), average values, accuracies.
 
-Each graph might be represented by its **adjacency matrix** (or incidence matrix).
+4. Verify whether the same most frequent / less frequent words are identified, and in the same relative order.
+5. Verify if those most frequent / less frequent words are similar in the text files of the same book in different languages.
 
-#### Devise and/or adapt strategies for:
-- Iterating through the generated candidate solutions and keeping the best feasible solution computed.
-- Ensuring that no such solutions are tested more than once.
-- Deciding when to stop testing candidate solutions of a certain size and start testing larger or smaller solutions, if that makes sense for your problem.
-- Deciding when to stop testing altogether: e.g., after a given number of candidate solutions, or after spending a certain amount of computation time, etc.
+The main logic for this project is:
+1. Compute the exact number of occurrences of each word.
+2. Estimate the number of occurrences of each word using approximate counters.
+- Perform a set of tests, repeating the approximate counts a few times.
+3. Estimate the n most frequent words, running your data stream algorithm for some values of n, e.g., 5, 10, 15, 20, …
+4. Compare the performance of the approximate counters and the data stream algorithm, between themselves and regarding the exact counts.
+5. Write a report (max. 10 pages).
 
-### Problem to be resolved in this project - Decision problem number 4 > Dominating set of size k
+### Data for the computational experiments – Simulating data streams
+1. Obtain text files from different editions of the same books, and in different languages – e.g., from Project Gutenberg.
 
-Given a **graph G** and a **size k** to a dominating set D, it is necessary to have as a **result** of the problem a solution that says if exists a **dominating set of G of size k**.
+2. Process the text files to:
+- Remove the Project Gutenberg file header and file tail, to only process the text of each book.
+- Remove all stop-words and punctuation marks.
+- Convert all letters to lowercase.
 
-**Context and definitions**
+## Approaches to resolve the Most Frequent and Less Frequent Words
+### Exact Counter
 
-For a given undirected grah G(V, E), with **n vertices** and **m edges**, does G have a **dominating set with k vertices**?
-A **dominating set of G** is a subset D of vertices, such that every vertex not in D is adjacent to, at least, one vertex in D.
+1. We start by reading the text file in chunks and extracting the words using a regex (regular expression).
+2. For each of the words found, this counter counts the exact number of occurrences of each word and stores it in a dictionary, already converted to lower case.
 
-A vertex is said to **dominate** itself and each of its neighbors, which means all its adjacent vertices. So, witslides of classesh a dominating set D, every vertex of G is dominated by some vertex in D.
+### Fixed probability Counter - with probability 1/4
 
-Given:
-- a simple graph G with n vertices and m edges
-- size k for a dominating set
-- a subset of vertices of G of size k, subset D
+1. The implementation of this counter is very similar to the previous one, except that the counter is only incremented if a random number generated by the Python library random is less than or equal to ¼. This will work as an increment for ¼ of the events.
+2. We also implement a function to estimate the total number of events by multiplying the first counter by the inverse of the probability used in the counter.
 
-Then we can create another subset S = G\{D}, which creates a subset with all the vertices of G that are not in D.
-That means that **D is a dominating set** if **all vertices of S are adjacent** to, at least, **one** of the **vertices in D**.
-The dominating D dominates all the vertices in G. We can also conclude that G is a dominating set but it is not the best solution.
+### Space Saving Count
 
-The **cardinality** of a set is equal to the **number of vertices** that are in the **set**.
-The **degree** of a vertex is the **number of adjacent vertices** it has.
-Each vertex **dominates itself** and their **adjacent vertices**.
-
-## Approaches to resolve this graph problem
-### Exhaustive Search Algorithm - 1st project
-
-In an exhaustive search the aim is to test all possible ways of solving a problem and choose an optimal solution. However, this is not very good in terms of computational complexity and can have huge execution times.
-
-Given a graph G and a size k for D:
-
-1. Create all **possible combinations** of **size k** of vertices of G to form a set D.
-2. **Verify** if the set **D** is a **dominating** set of G. This verification can be easy by using the set S = G\{D} to check the adjacencies.
-3. Store all the possible dominating sets D.
-4. **Choose** the **best solution** or one of the bests.
-
-### Greedy Heuristic - 1st project
-
-In this case, we cannot always find the optimal solution, sometimes we just get an **approximation**. However, we can **test** later the **precision** of the approximation.
-Furthermore, it is an algorithm paradigm that makes locally optimal choices by each step/stage, hoping to reach a global optimum, a good solution. At each step, it also satisfies the constraints.
-
-Given a graph G and a size k for D:
-
-1. **Evaluate** the **vertex degrees**.
-2. **Pick** the vertex with **higher degree** until the set **D reaches** the **size k**.
-3. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution.
-    - If **NOT**, we need to change the last vertices added.
-4. Maybe, we might need to use the adjacency matrix to choose not only the higher degree vertex but one that covers the last adjacent vertices so D becomes a dominating set.
-
-### Randomized Algorithm
-
-A randomized algorithm use a degree of randomness as part of an algorithm’s logic, aiming at good performance on average always having some error associated.
-
-#### First Approach
-Given a graph G and a size k for D:
-
-1. Create a **random possible combination** of **size k** of vertices of G to form a set D.
-2. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution (1).
-    - If **NOT**, we have not found a solution (0).
-
-#### Second Approach
-
-Given a graph G and a size k for D:
-
-1. Create some **random possible combination** of **size k** of vertices of G to form a set D.
-2. Create around 7 possible combinations. 
-3. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution (1).
-    - If **NOT**, we have not found a solution (0).
-
-#### Third Approach
-
-Given a graph G and a size k for D:
-
-1. Create some **random possible combination** of **size k** of vertices of G to form a set D.
-2. Create combinations until it reaches 25 combinations or the execution time reaches 10. 
-3. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution (1).
-    - If **NOT**, we have not found a solution (0).
-
-#### Fourth Approach
-
-Given a graph G and a size k for D:
-
-1. Create some **random possible combination** with some **randomness degree** of **size k** of vertices of G to form a set D.
-2. **Combine** some **appropriate heuristic**.
-    - Apply the same heuristic as the first project, choosing the nodes with higher coverage over the undominated nodes.
-3. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution (1).
-    - If **NOT**, we have not found a solution (0).
-
-#### Fifth Approach
-
-Given a graph G and a size k for D:
-
-1. Create some **random possible combination** with some **randomness degree** of **size k** of vertices of G to form a set D.
-2. **Combine** some **appropriate heuristic**.
-    - Apply the same heuristic as the first project, choosing the nodes with higher degree.
-3. **Verify** if the set **D** is a **dominating** set of G.
-    - If **YES**, we have found a solution (1).
-    - If **NOT**, we have not found a solution (0).
+1. Initialise the value of k slots, the number of words stored in the dictionary.
+2. Read the text file in chunks, extracting the different words.
+3. For each word:
+    - If word is already in the dictionary, increment its count.
+    - If word is not in the dictionary and the length of the dictionary is less than k, add word to the dictionary with a count of one.
+    - If word is not in the dictionary and there is no space:
+        > * Replace the item with the smallest count with word.
+        > * Assign count with smallestCount + 1
 
 ### Test the project
 To test this project it is need to **install** the **requirements.txt** file.
-
-### Bibliography
-- classes slides: https://elearning.ua.pt/course/view.php?id=5704
-- https://youtu.be/Lg2t1xY6Cbo?si=h7wjd1BNNF5szuTl
-- https://youtu.be/wilfM_GNjhA?si=13vKtKl30k1V_QAw
-- https://ajc.maths.uq.edu.au/pdf/48/ajc_v48_p175.pdf
-- https://www.enjoyalgorithms.com/blog/find-all-combinations-of-k-numbers
-
-- https://www.khanacademy.org/computing/computer-science/cryptography/random-algorithms-probability/v/randomized-algorithms-prime-adventure-part-8

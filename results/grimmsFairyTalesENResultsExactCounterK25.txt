@@ -1,0 +1,64 @@
+Results of texts/grimmsFairyTalesEN.txt
+Measure                 Value
+----------------  -----------
+Average Time (s)      0.01782
+Vocabulary Size    5103
+Number of Events  44876
+Minimum               1
+Mean                  8.794
+Maximum            1160
+
+Top k Most Frequent Words:
+said: 1160
+came: 459
+went: 442
+one: 401
+little: 400
+away: 291
+go: 277
+king: 275
+would: 265
+could: 259
+took: 247
+man: 220
+old: 205
+good: 205
+time: 198
+upon: 196
+come: 188
+day: 184
+saw: 183
+home: 180
+shall: 168
+take: 167
+must: 166
+well: 166
+thought: 165
+
+
+Bottom k Less Frequent Words:
+preparers: 1
+text: 1
+based: 1
+translations: 1
+kinder: 1
+und: 1
+hausmärchen: 1
+marian: 1
+edwardes: 1
+contents: 1
+hood: 1
+snapping: 1
+council: 1
+golde: 1
+merrymaking: 1
+withstand: 1
+fo: 1
+x: 1
+repent: 1
+droll: 1
+desp: 1
+arrive: 1
+bathinghouse: 1
+bath: 1
+stops: 1

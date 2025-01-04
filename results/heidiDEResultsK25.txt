@@ -1,7 +1,7 @@
 Results of texts/heidiDE.txt
 Measure                 Value  Absolute Error    Relative Error (%)
 ----------------  -----------  ----------------  --------------------
-Average Time (s)      0.00608  -                 -
+Average Time (s)      0.00609  -                 -
 Vocabulary Size    1913.4      2723.596          58.736
 Number of Events  17325.8      6.212             0.036
 Minimum               4        3.0               300.0
@@ -40,7 +40,6 @@ alp            20   61.888    108                        0.112                  
 Accuracy: 99.96 %
 Precision: 96.00 %
 Average Precision (relative order): 38.59 %
-Relative Order Accuracy (most frequent): 0.00%
 Word               Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 ---------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 e                    4       4      4                            3                              300           0                     0
@@ -72,4 +71,3 @@ fortmeckernd         4       4      4                            3              
 Accuracy: 98.92 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

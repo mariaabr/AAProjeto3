@@ -1,0 +1,54 @@
+Results for texts/grimmsFairyTalesEN.txt
+
+Top k=50 Most Frequent Words Comparison between Exact and Space Saving Counter
+
+said                 -- Exact: 1160  | Space Saving: 1166  -- Acc: 100.52
+came                 -- Exact: 459   | Space Saving: 892   -- Acc: 194.34
+went                 -- Exact: 442   | Space Saving: 0     -- Acc: 0.0 
+one                  -- Exact: 401   | Space Saving: 0     -- Acc: 0.0 
+little               -- Exact: 400   | Space Saving: 0     -- Acc: 0.0 
+away                 -- Exact: 291   | Space Saving: 0     -- Acc: 0.0 
+go                   -- Exact: 277   | Space Saving: 0     -- Acc: 0.0 
+king                 -- Exact: 275   | Space Saving: 0     -- Acc: 0.0 
+would                -- Exact: 265   | Space Saving: 0     -- Acc: 0.0 
+could                -- Exact: 259   | Space Saving: 0     -- Acc: 0.0 
+took                 -- Exact: 247   | Space Saving: 0     -- Acc: 0.0 
+man                  -- Exact: 220   | Space Saving: 0     -- Acc: 0.0 
+old                  -- Exact: 205   | Space Saving: 0     -- Acc: 0.0 
+good                 -- Exact: 205   | Space Saving: 0     -- Acc: 0.0 
+time                 -- Exact: 198   | Space Saving: 0     -- Acc: 0.0 
+upon                 -- Exact: 196   | Space Saving: 0     -- Acc: 0.0 
+come                 -- Exact: 188   | Space Saving: 0     -- Acc: 0.0 
+day                  -- Exact: 184   | Space Saving: 0     -- Acc: 0.0 
+saw                  -- Exact: 183   | Space Saving: 0     -- Acc: 0.0 
+home                 -- Exact: 180   | Space Saving: 0     -- Acc: 0.0 
+shall                -- Exact: 168   | Space Saving: 0     -- Acc: 0.0 
+take                 -- Exact: 167   | Space Saving: 0     -- Acc: 0.0 
+must                 -- Exact: 166   | Space Saving: 0     -- Acc: 0.0 
+well                 -- Exact: 166   | Space Saving: 0     -- Acc: 0.0 
+thought              -- Exact: 165   | Space Saving: 0     -- Acc: 0.0 
+father               -- Exact: 160   | Space Saving: 0     -- Acc: 0.0 
+let                  -- Exact: 158   | Space Saving: 0     -- Acc: 0.0 
+soon                 -- Exact: 156   | Space Saving: 892   -- Acc: 571.79
+see                  -- Exact: 155   | Space Saving: 0     -- Acc: 0.0 
+cried                -- Exact: 153   | Space Saving: 0     -- Acc: 0.0 
+back                 -- Exact: 152   | Space Saving: 0     -- Acc: 0.0 
+great                -- Exact: 151   | Space Saving: 0     -- Acc: 0.0 
+wife                 -- Exact: 150   | Space Saving: 0     -- Acc: 0.0 
+give                 -- Exact: 148   | Space Saving: 0     -- Acc: 0.0 
+last                 -- Exact: 146   | Space Saving: 0     -- Acc: 0.0 
+two                  -- Exact: 146   | Space Saving: 892   -- Acc: 610.96
+way                  -- Exact: 145   | Space Saving: 0     -- Acc: 0.0 
+long                 -- Exact: 144   | Space Saving: 0     -- Acc: 0.0 
+mother               -- Exact: 143   | Space Saving: 0     -- Acc: 0.0 
+put                  -- Exact: 134   | Space Saving: 0     -- Acc: 0.0 
+door                 -- Exact: 132   | Space Saving: 0     -- Acc: 0.0 
+fell                 -- Exact: 130   | Space Saving: 0     -- Acc: 0.0 
+asked                -- Exact: 128   | Space Saving: 0     -- Acc: 0.0 
+hans                 -- Exact: 126   | Space Saving: 0     -- Acc: 0.0 
+still                -- Exact: 126   | Space Saving: 0     -- Acc: 0.0 
+sat                  -- Exact: 125   | Space Saving: 0     -- Acc: 0.0 
+till                 -- Exact: 125   | Space Saving: 0     -- Acc: 0.0 
+like                 -- Exact: 125   | Space Saving: 0     -- Acc: 0.0 
+nothing              -- Exact: 123   | Space Saving: 0     -- Acc: 0.0 
+get                  -- Exact: 122   | Space Saving: 0     -- Acc: 0.0 

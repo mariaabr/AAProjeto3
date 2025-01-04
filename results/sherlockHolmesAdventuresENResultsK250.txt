@@ -1,12 +1,12 @@
 Results of texts/sherlockHolmesAdventuresEN.txt
-Measure                 Value  Absolute Error    Relative Error (%)
-----------------  -----------  ----------------  --------------------
-Average Time (s)      0.01646  -                 -
-Vocabulary Size    4045.32     4506.684          52.697
-Number of Events  46985.2      5.24              0.011
-Minimum               4        3.0               300.0
-Mean                 11.615    6.122             111.434
-Maximum             501.752    15.752            3.241
+Measure                Value  Absolute Error    Relative Error (%)
+----------------  ----------  ----------------  --------------------
+Average Time (s)      0.0148  -                 -
+Vocabulary Size    4045.32    4506.684          52.697
+Number of Events  46985.2     5.24              0.011
+Minimum               4       3.0               300.0
+Mean                 11.615   6.122             111.434
+Maximum             501.752   15.752            3.241
 
 Top k=250 Most Frequent Words:
 Word          Min      Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
@@ -265,7 +265,6 @@ used            4   30.18       60                     0.18                     
 Accuracy: 99.95 %
 Precision: 99.20 %
 Average Precision (relative order): 23.86 %
-Relative Order Accuracy (most frequent): 0.00%
 Word                 Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 -----------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 judicial               4       4      4                            3                              300           0                     0
@@ -522,4 +521,3 @@ insig                  4       4      4                            3            
 Accuracy: 94.15 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

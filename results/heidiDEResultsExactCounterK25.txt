@@ -1,0 +1,64 @@
+Results of texts/heidiDE.txt
+Measure                 Value
+----------------  -----------
+Average Time (s)      0.00766
+Vocabulary Size    4637
+Number of Events  17332
+Minimum               1
+Mean                  3.738
+Maximum             409
+
+Top k Most Frequent Words:
+heidi: 409
+peter: 229
+klara: 168
+sagte: 149
+kam: 124
+herr: 123
+immer: 123
+ja: 123
+großvater: 122
+schon: 119
+ganz: 115
+großmama: 115
+konnte: 103
+mehr: 103
+doktor: 102
+großmutter: 100
+öhi: 92
+gar: 84
+mußte: 84
+wenig: 79
+muß: 77
+gut: 74
+oben: 72
+gleich: 68
+stand: 63
+
+
+Bottom k Less Frequent Words:
+produced: 1
+gunther: 1
+olesch: 1
+this: 1
+text: 1
+has: 1
+been: 1
+derived: 1
+from: 1
+html: 1
+files: 1
+at: 1
+projekt: 1
+gutenberg: 1
+de: 1
+httpwwwgutenberg2000despyriheidi2heidi2htm: 1
+prepared: 1
+gerd: 1
+bouillon: 1
+johanna: 1
+spyri: 1
+zurückgebracht: 1
+straße: 1
+septembermorgen: 1
+steine: 1

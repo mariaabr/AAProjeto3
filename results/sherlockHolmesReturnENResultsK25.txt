@@ -1,12 +1,12 @@
 Results of texts/sherlockHolmesReturnEN.txt
-Measure                Value  Absolute Error    Relative Error (%)
-----------------  ----------  ----------------  --------------------
-Average Time (s)      0.0179  -                 -
-Vocabulary Size    4211.42    4643.576          52.44
-Number of Events  51560.6     8.588             0.017
-Minimum               4       3.0               300.0
-Mean                 12.244   6.422             110.313
-Maximum             689.316   0.684             0.099
+Measure                 Value  Absolute Error    Relative Error (%)
+----------------  -----------  ----------------  --------------------
+Average Time (s)      0.01726  -                 -
+Vocabulary Size    4211.42     4643.576          52.44
+Number of Events  51560.6      8.588             0.017
+Minimum               4        3.0               300.0
+Mean                 12.244    6.422             110.313
+Maximum             689.316    0.684             0.099
 
 Top k=25 Most Frequent Words:
 Word       Min     Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
@@ -40,7 +40,6 @@ nothing     92  155.412    224                        0.412                     
 Accuracy: 99.98 %
 Precision: 96.00 %
 Average Precision (relative order): 75.17 %
-Relative Order Accuracy (most frequent): 0.00%
 Word             Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 -------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 hereby             4       4      4                            3                              300           0                     0
@@ -72,4 +71,3 @@ overpowering       4       4      4                            3                
 Accuracy: 99.44 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

@@ -1,7 +1,7 @@
 Results of texts/grimmsFairyTalesEN.txt
 Measure                 Value  Absolute Error    Relative Error (%)
 ----------------  -----------  ----------------  --------------------
-Average Time (s)      0.01514  -                 -
+Average Time (s)      0.01391  -                 -
 Vocabulary Size    2705.52     2397.481          46.982
 Number of Events  44877.5      1.46              0.003
 Minimum               4        3.0               300.0
@@ -515,7 +515,6 @@ showed           4    18.4569     48                   0.456914                 
 Accuracy: 99.92 %
 Precision: 99.60 %
 Average Precision (relative order): 17.53 %
-Relative Order Accuracy (most frequent): 0.00%
 Word              Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 --------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 eaters              4       4      4                            3                              300           0                     0
@@ -1022,4 +1021,3 @@ pant                4       4      4                            3               
 Accuracy: 80.40 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

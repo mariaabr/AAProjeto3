@@ -1,7 +1,7 @@
 Results of texts/heidiEN.txt
 Measure                 Value  Absolute Error    Relative Error (%)
 ----------------  -----------  ----------------  --------------------
-Average Time (s)      0.00879  -                 -
+Average Time (s)      0.00796  -                 -
 Vocabulary Size    1985.07     2118.928          51.631
 Number of Events  25276.4      3.568             0.014
 Minimum               4        3.0               300.0
@@ -40,7 +40,6 @@ uncle           40   94.172    156                        0.828                 
 Accuracy: 100.00 %
 Precision: 100.00 %
 Average Precision (relative order): 100.00 %
-Relative Order Accuracy (most frequent): 0.00%
 Word              Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 --------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 petticoat           4       4      4                            3                              300           0                     0
@@ -72,4 +71,3 @@ goldenbrown         4       4      4                            3               
 Accuracy: 98.78 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 0.00%

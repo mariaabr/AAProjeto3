@@ -1,12 +1,12 @@
 Results of texts/heidiFI.txt
-Measure                 Value  Absolute Error    Relative Error (%)
-----------------  -----------  ----------------  --------------------
-Average Time (s)      0.00727  -                 -
-Vocabulary Size    2653.58     4349.417          62.108
-Number of Events  19705.8      7.16              0.036
-Minimum               4        3.0               300.0
-Mean                  7.427    4.612             163.843
-Maximum             295.212    0.212             0.072
+Measure               Value  Absolute Error    Relative Error (%)
+----------------  ---------  ----------------  --------------------
+Average Time (s)      0.008  -                 -
+Vocabulary Size    2653.58   4349.417          62.108
+Number of Events  19705.8    7.16              0.036
+Minimum               4      3.0               300.0
+Mean                  7.427  4.612             163.843
+Maximum             295.212  0.212             0.072
 
 Top k=25 Most Frequent Words:
 Word       Min     Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
@@ -40,7 +40,6 @@ isoäiti     20   54.272    100                        0.272                    
 Accuracy: 99.97 %
 Precision: 96.00 %
 Average Precision (relative order): 81.26 %
-Relative Order Accuracy (most frequent): 0.00%
 Word               Min    Mean    Max    Mean Absolute Error (MAE)    Mean Relative Error (MRE - %)    Variance    Standard Deviation
 ---------------  -----  ------  -----  ---------------------------  -------------------------------  ----------  --------------------
 hn                   4       4      4                            3                              300           0                     0
@@ -72,4 +71,3 @@ tapahtuuhan          4       4      4                            3              
 Accuracy: 99.29 %
 Precision: 0.00 %
 Average Precision (relative order): 0.00 %
-Relative Order Accuracy (least frequent): 4.00%
